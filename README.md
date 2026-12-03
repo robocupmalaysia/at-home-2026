@@ -6,6 +6,7 @@
 - [Teams](#teams)
   - [@Home Open Platform League](#home-open-platform-league)
   - [@Home Education](#home-education)
+- [List of Items](#list-of-items)
  
 ## Rules
 
@@ -32,3 +33,9 @@
 - UTHM
 - Skuba (KU)
 - NK
+
+## List of Items
+
+- [List of names](./names/names.md)
+- [List of drinks](./names//drinks.md)
+- [List of known objects](./objects/objects.md)
