@@ -61,4 +61,5 @@
 
 - [List of names](./names/names.md)
 - [List of drinks](./names//drinks.md)
+- [List of locations](./maps/location_names.md)
 - [List of known objects](./objects/objects.md)
