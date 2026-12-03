@@ -9,7 +9,7 @@
  
 ## Rules
 
-- [Rule for @HomeOPL ](./rules/at-home-robocup-my-2025.pdf)
+- [Rule for @HomeOPL ](./rules/rulebook2025.pdf)
 - Rule for @HomeEDU: Similar to @HomeOPL but contains only 3 tasks:
   - Help me carry
   - Receptionist
