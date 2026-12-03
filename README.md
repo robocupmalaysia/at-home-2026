@@ -6,6 +6,7 @@
 - [Teams](#teams)
   - [@Home Open Platform League](#home-open-platform-league)
   - [@Home Education](#home-education)
+- [Arena Layout](#arena-layout)
 - [List of Items](#list-of-items)
  
 ## Rules
@@ -31,8 +32,30 @@
 - Ri-one
 - Xian
 - UTHM
-- Skuba (KU)
+- Cleaning Man (KU)
 - NK
+
+## Arena Layout
+
+![Arena layout](./maps/map_layout.png)
+
+### Arena Photos
+
+#### Kitchen
+
+![Kitchen](./maps/kitchen.jpg)
+
+#### Office
+
+![Office](./maps/office.jpg)
+
+#### BedRoom
+
+![Bedroom](./maps/bedroom.jpg)
+
+#### Living Room
+
+![Living Room](./maps/living_room.jpg)
 
 ## List of Items
 
