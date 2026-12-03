@@ -24,7 +24,7 @@
 |   Objectname   |         Image           |
 | :------------: | :---------------------: |
 | Koh-kae | ![](./koh-kae.jpg) |
-| Lays | ![](./koh-kae.jpg) |
+| Lays | ![](./lays.jpg) |
 | Mr.Potato | ![](./mister_potato.jpg) |
 | Pocky | ![](./pocky.jpg) |
 | Pringles | ![](./pringles.jpg) |
