@@ -6,6 +6,15 @@
 - [Teams](#teams)
   - [@Home Open Platform League](#home-open-platform-league)
   - [@Home Education](#home-education)
+- [Scores](#scores)
+  - [@Home OPL](#home-opl)
+    - [Stage 1](#stage-1-unnormalized)
+    - [Stage 2](#stage-2-unnormalized)
+    - [Final](#final)
+  - [@Home EDU](#home-edu)
+    - [Task 1](#task-1-unnormalized)
+    - [Task 2](#task-2-unnormalized)
+    - [Final](#final-1)
 - [Schedules](#schedules)
   - [Setup Day: 3 December 2026](#setup-day-3-december-2026)
   - [Stage 1: 4 December 2026](#stage-1-4-december-2026)
@@ -44,6 +53,39 @@
 - UTHM
 - Cleaning Man (KU)
 - NK
+
+## Scores
+
+### @Home OPL
+
+#### Stage 1 (Unnormalized)
+
+| Team name            | Help Me Carry | GPSR | Receptionist | Storing Groceries | Total |
+| -------------------- | ------------- | ---- | ------------ | ----------------- | ----- |
+| UPM | 400 | 0 | 0 | 45 | 445 |
+| UTAR | 0 | 0 | 0 | 15 | 15 |
+
+#### Stage 2 (Unnormalized)
+
+TBA
+
+#### Final
+
+TBA
+
+### @Home EDU
+
+#### Task 1 (Unnormalized)
+
+TBA
+
+#### Task 2 (Unnormalized)
+
+TBA
+
+### Final
+
+TBA
 
 ## Schedules
 
