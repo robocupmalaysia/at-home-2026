@@ -14,8 +14,7 @@
     - [Final](#final)
   - [@Home EDU](#home-edu)
     - [Poster](#poster-unnormalized-1)
-    - [Task 1](#task-1-unnormalized)
-    - [Task 2](#task-2-unnormalized)
+    - [Tasks](#tasks-unnormalized)
     - [Final](#final-1)
 - [Schedules](#schedules)
   - [Setup Day: 3 December 2026](#setup-day-3-december-2026)
@@ -103,13 +102,17 @@
 | UTHM | 6.86 |
 | NK | 5.71 |
 
-#### Task 1 (Unnormalized)
+#### Tasks (Unnormalized)
 
-TBA
-
-#### Task 2 (Unnormalized)
-
-TBA
+| Team name | Help Me Carry | Receptionist | Restaurant | Total |
+| --------- | ------------- | ------------ | ---------- | ----- |
+| PNB | TBA | TBA | TBA | TBA |
+| UniMAP | TBA | TBA | TBA | TBA |
+| UTAR | TBA | TBA | TBA | TBA |
+| Cleaning Man | TBA | TBA | TBA | TBA |
+| Ri-one | TBA | TBA | TBA | TBA |
+| Xian | TBA | TBA | TBA | TBA |
+| UTHM | TBA | TBA | TBA | TBA |
 
 ### Final
 
