@@ -8,10 +8,12 @@
   - [@Home Education](#home-education)
 - [Scores](#scores)
   - [@Home OPL](#home-opl)
+    - [Poster](#poster)
     - [Stage 1](#stage-1-unnormalized)
     - [Stage 2](#stage-2-unnormalized)
     - [Final](#final)
   - [@Home EDU](#home-edu)
+    - [Poster](#poster-1)
     - [Task 1](#task-1-unnormalized)
     - [Task 2](#task-2-unnormalized)
     - [Final](#final-1)
@@ -58,6 +60,13 @@
 
 ### @Home OPL
 
+#### Poster (Unnormalized)
+
+| Team name | Score |
+| --------- | ----- |
+| UPM | 9.5 |
+| UTAR | 10 |
+
 #### Stage 1 (Unnormalized)
 
 | Team name            | Help Me Carry | GPSR | Receptionist | Storing Groceries | Total |
@@ -80,6 +89,19 @@
 | UTAR | TBA |
 
 ### @Home EDU
+
+#### Poster (Unnormalized)
+
+| Team name | Score |
+| --------- | ----- |
+| PNB | 8.14 |
+| UniMAP | 7.86 |
+| UTAR | 7.71 |
+| Cleaning Man | 7.71 |
+| Ri-one | 7.57 |
+| Xian | 7.00 |
+| UTHM | 6.86 |
+| NK | 5.71 |
 
 #### Task 1 (Unnormalized)
 
