@@ -62,10 +62,10 @@
 | -------------------- | ------ |
 | UTAR | ✅ |
 | PNB | ✅ |
-| UniMAP | ❌ |
+| UniMAP | ✅ |
 | Ri-one | ✅ |
-| Xian | ❌ |
-| UTHM | ❌ |
+| Xian | ✅ |
+| UTHM | ✅ |
 | Cleaning Man (KU) | ✅ |
 | NK | ❌ |
 
