@@ -155,6 +155,8 @@ TBA
 
 **Note:**
 
+- The shopping bag is the one used in "Help Me Carry" task.
+
 ![Receptionist Layout](./maps/storing.png)
 
 ## List of Items
