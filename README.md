@@ -67,11 +67,17 @@
 
 #### Stage 2 (Unnormalized)
 
-TBA
+| Team name            | Clean the Table | EGPSR | Restaurant | Give Me a Hand | Total |
+| -------------------- | --------------- | ----- | ---------- | -------------- | ----- |
+| UPM | TBA | TBA | TBA | TBA | TBA |
+| UTAR | TBA | TBA | TBA | TBA | TBA |
 
 #### Final
 
-TBA
+| Team name            | Score |
+| -------------------- | ----- |
+| UPM | TBA |
+| UTAR | TBA |
 
 ### @Home EDU
 
