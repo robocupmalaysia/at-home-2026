@@ -146,15 +146,7 @@ TBA
 
 **Note:**
 
-- List of _interest_:
-  - Gardening
-  - Science fiction
-  - Cooking
-  - Hiking
-  - Photography
-  - Classical music
-  - Board games
-  - Football
+- [List of interest](./names/interest.md)
 - Host name is _David_. He likes _Coke_ and _Photography_.
 
 ![Receptionist Layout](./maps/receptionist.png)
