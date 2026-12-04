@@ -84,24 +84,24 @@
 >
 > **15.30 - General Purpose Service Robot (GPSR)**
 >
-> | Test                 | Volunteer            | Jury1                | Jury2                |
-> | -------------------- | -------------------- | -------------------- | -------------------- |
-> | UTAR | UPM | UPM | UPM |
-> | UPM | UTAR | UTAR | UTAR |
+> | Test                 | Jury1                | Jury2                |
+> | -------------------- | -------------------- | -------------------- |
+> | UTAR | UPM | UPM |
+> | UPM | UTAR | UTAR |
 >
 > **16.30 - Receptionist**
 >
-> | Test                 | Volunteer            | Jury1                | Jury2                |
-> | -------------------- | -------------------- | -------------------- | -------------------- |
+> | Test                 | Volunteer (3 persons) | Jury1                | Jury2                |
+> | -------------------- | --------------------- | -------------------- | -------------------- |
 > | UPM | UTAR | UTAR | UTAR |
 > | UTAR | UPM | UPM | UPM |
 >
 > **17.30 - Storing Groceries**
 >
-> | Test                 | Volunteer            | Jury1                | Jury2                |
-> | -------------------- | -------------------- | -------------------- | -------------------- |
-> | UTAR | UPM | UPM | UPM |
-> | UPM | UTAR | UTAR | UTAR |
+> | Test                 | Jury1                | Jury2                |
+> | -------------------- | -------------------- | -------------------- |
+> | UTAR | UPM | UPM |
+> | UPM | UTAR | UTAR |
 
 #### @HOME EDU Arena
 
