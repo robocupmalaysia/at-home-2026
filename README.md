@@ -75,11 +75,59 @@
 
 #### @HOME OPL Arena
 
-TBA
+> **14.30 - Help Me Carry**
+>
+> | Test                 | Volunteer (1 person) | Jury1                | Jury2                |
+> | -------------------- | -------------------- | -------------------- | -------------------- |
+> | UPM | UTAR | UTAR | UTAR |
+> | UTAR | UPM | UPM | UPM |
+>
+> **15.30 - General Purpose Service Robot (GPSR)**
+>
+> | Test                 | Volunteer            | Jury1                | Jury2                |
+> | -------------------- | -------------------- | -------------------- | -------------------- |
+> | UTAR | UPM | UPM | UPM |
+> | UPM | UTAR | UTAR | UTAR |
+>
+> **16.30 - Receptionist**
+>
+> | Test                 | Volunteer            | Jury1                | Jury2                |
+> | -------------------- | -------------------- | -------------------- | -------------------- |
+> | UPM | UTAR | UTAR | UTAR |
+> | UTAR | UPM | UPM | UPM |
+>
+> **17.30 - Storing Groceries**
+>
+> | Test                 | Volunteer            | Jury1                | Jury2                |
+> | -------------------- | -------------------- | -------------------- | -------------------- |
+> | UTAR | UPM | UPM | UPM |
+> | UPM | UTAR | UTAR | UTAR |
 
 #### @HOME EDU Arena
 
-TBA
+> **14.30 - Help Me Carry**
+>
+> | Test             | Staff (1 person) | Jury1            | Jury2            |
+> | ---------------- | ---------------- | ---------------- | ---------------- |
+> | UTAR | PNB | UniMAP | Ri-one |
+> | PNB | UniMAP | Ri-one | Xian |
+> | UniMAP | Ri-one | Xian | UTHM |
+> | Ri-one | Xian | UTHM | Cleaning Man |
+> | Xian | UTHM | Cleaning Man | UTAR |
+> | UTHM | Cleaning Man | UTAR | PNB |
+> | Cleaning Man | UTAR | PNB | UniMAP |
+> 
+> **16.00 - Receptionist**
+> 
+> | Test             | Staff (2 persons) | Jury1            | Jury2            |
+> | ---------------- | ----------------- | ---------------- | ---------------- |
+> | Cleaning Man | UTHM | Xian | Ri-one | 
+> | UTHM | Xian | Ri-one | UniMAP |
+> | Xian | Ri-one | UniMAP | PNB |
+> | Ri-one | UniMAP | PNB | UTAR |
+> | UniMAP | PNB | UTAR | Cleaning Man |
+> | PNB | UTAR | Cleaning Man | UTHM |
+> | UTAR | Cleaning Man | UTHM | Xian |
 
 ---
 
