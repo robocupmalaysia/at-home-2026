@@ -37,7 +37,7 @@
 
 ## Arena Layout
 
-![Arena layout](./maps/map_layout.png)
+![Arena layout](./maps/arena_layout.png)
 
 ### Arena Photos
 
