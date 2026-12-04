@@ -77,31 +77,37 @@
 
 > **14.30 - Help Me Carry**  (5 minutes)
 >
-> | Test                 | Volunteer (1 person) | Jury1                | Jury2                |
-> | -------------------- | -------------------- | -------------------- | -------------------- |
-> | UPM | UTAR | UTAR | UTAR |
-> | UTAR | UPM | UPM | UPM |
+> | Test                 | Volunteer (1 person) | Jury                |
+> | -------------------- | -------------------- | ------------------- |
+> | UPM | UTAR | UTAR |
+> | UTAR | UPM | UPM |
 >
 > **15.30 - GPSR** (5 minutes)
 >
-> | Test                 | Jury1                | Jury2                |
-> | -------------------- | -------------------- | -------------------- |
-> | UTAR | UPM | UPM |
-> | UPM | UTAR | UTAR |
+> | Test                 | Jury                |
+> | -------------------- | ------------------- |
+> | UTAR | UPM |
+> | UPM | UTAR |
 >
 > **16.30 - Receptionist** (6 minutes)
 >
-> | Test                 | Volunteer (3 persons) | Jury1                | Jury2                |
-> | -------------------- | --------------------- | -------------------- | -------------------- |
-> | UPM | UTAR | UTAR | UTAR |
-> | UTAR | UPM | UPM | UPM |
+> | Test                 | Volunteer (3 persons) | Jury                |
+> | -------------------- | --------------------- | ------------------- |
+> | UPM | UTAR | UTAR |
+> | UTAR | UPM | UPM |
 >
 > **17.30 - Storing Groceries** (7 minutes)
 >
-> | Test                 | Jury1                | Jury2                |
-> | -------------------- | -------------------- | -------------------- |
-> | UTAR | UPM | UPM |
-> | UPM | UTAR | UTAR |
+> | Test                 | Jury                |
+> | -------------------- | ------------------- |
+> | UTAR | UPM |
+> | UPM | UTAR |
+>
+> **18.30 - Open Challenge** (10 minutes)
+>
+> | Test                 | Jury                |
+> | -------------------- | ------------------- |
+> | TBA | TBA |
 
 #### @HOME EDU Arena
 
@@ -196,6 +202,7 @@ TBA
 
 - [List of interest](./names/interest.md)
 - Host name is _David_. He likes _Coke_ and _Photography_.
+- [EDU] Team can select either detecting a new incoming guest by a _bell-ringing sound_ or _detecting if the door is opening_.
 
 ![Receptionist Layout](./maps/receptionist.png)
 
