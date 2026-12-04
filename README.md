@@ -6,6 +6,11 @@
 - [Teams](#teams)
   - [@Home Open Platform League](#home-open-platform-league)
   - [@Home Education](#home-education)
+- [Schedules](#schedules)
+  - [Setup Day: 3 December 2026](#setup-day-3-december-2026)
+  - [Stage 1: 4 December 2026](#stage-1-4-december-2026)
+    - [@Home OPL Arena](#home-opl-arena)
+    - [@Home EDU Arena](#home-edu-arena)
 - [Arena Layout](#arena-layout)
 - [Task Information](#task-information)
   - [Help_Me_Carry](#help-me-carry)
@@ -39,6 +44,38 @@
 - UTHM
 - Cleaning Man (KU)
 - NK
+
+## Schedules
+
+### Setup Day: 3 December 2026
+
+#### Robot Inspection (OPL)
+
+| Team                 | Status |
+| -------------------- | ------ |
+| UPM                  | ✅     |
+| UTAR                 | ✅     |
+
+#### Robot Inspection (EDU)
+
+| Team                 | Status |
+| -------------------- | ------ |
+| UTAR | ✅ |
+| PNB | ✅ |
+| UniMAP | ❌ |
+| Ri-one | ✅ |
+| Xian | ❌ |
+| UTHM | ❌ |
+| Cleaning Man (KU) | ✅ |
+| NK | ❌ |
+
+---
+
+### Stage 1: 4 December 2026
+
+#### @HOME OPL Arena
+
+#### @HOME EDU Arena
 
 ## Arena Layout
 
