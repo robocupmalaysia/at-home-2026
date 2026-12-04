@@ -9,8 +9,8 @@
 - [Schedules](#schedules)
   - [Setup Day: 3 December 2026](#setup-day-3-december-2026)
   - [Stage 1: 4 December 2026](#stage-1-4-december-2026)
-    - [@Home OPL Arena](#home-opl-arena)
-    - [@Home EDU Arena](#home-edu-arena)
+  - [Stage 2: 5 December 2026](#stage-2-5-december-2026)
+  - [Final: 6 December 2026](#final-6-december-2026)
 - [Arena Layout](#arena-layout)
 - [Task Information](#task-information)
   - [Help_Me_Carry](#help-me-carry)
@@ -75,7 +75,35 @@
 
 #### @HOME OPL Arena
 
+TBA
+
 #### @HOME EDU Arena
+
+TBA
+
+---
+
+### Stage 2: 5 December 2026
+
+#### @HOME OPL Arena
+
+TBA
+
+#### @HOME EDU Arena
+
+TBA
+
+---
+
+### Final: 6 December 2026
+
+#### @HOME OPL Arena
+
+TBA
+
+#### @HOME EDU Arena
+
+TBA
 
 ## Arena Layout
 
