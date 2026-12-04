@@ -75,28 +75,28 @@
 
 #### @HOME OPL Arena
 
-> **14.30 - Help Me Carry**
+> **14.30 - Help Me Carry**  (5 minutes)
 >
 > | Test                 | Volunteer (1 person) | Jury1                | Jury2                |
 > | -------------------- | -------------------- | -------------------- | -------------------- |
 > | UPM | UTAR | UTAR | UTAR |
 > | UTAR | UPM | UPM | UPM |
 >
-> **15.30 - General Purpose Service Robot (GPSR)**
+> **15.30 - GPSR** (5 minutes)
 >
 > | Test                 | Jury1                | Jury2                |
 > | -------------------- | -------------------- | -------------------- |
 > | UTAR | UPM | UPM |
 > | UPM | UTAR | UTAR |
 >
-> **16.30 - Receptionist**
+> **16.30 - Receptionist** (6 minutes)
 >
 > | Test                 | Volunteer (3 persons) | Jury1                | Jury2                |
 > | -------------------- | --------------------- | -------------------- | -------------------- |
 > | UPM | UTAR | UTAR | UTAR |
 > | UTAR | UPM | UPM | UPM |
 >
-> **17.30 - Storing Groceries**
+> **17.30 - Storing Groceries** (7 minutes)
 >
 > | Test                 | Jury1                | Jury2                |
 > | -------------------- | -------------------- | -------------------- |
@@ -105,7 +105,7 @@
 
 #### @HOME EDU Arena
 
-> **14.30 - Help Me Carry**
+> **14.30 - Help Me Carry** (5 minutes)
 >
 > | Test             | Staff (1 person) | Jury1            | Jury2            |
 > | ---------------- | ---------------- | ---------------- | ---------------- |
@@ -117,7 +117,7 @@
 > | UTHM | Cleaning Man | UTAR | PNB |
 > | Cleaning Man | UTAR | PNB | UniMAP |
 > 
-> **16.00 - Receptionist**
+> **16.00 - Receptionist** (6 minutes)
 > 
 > | Test             | Staff (2 persons) | Jury1            | Jury2            |
 > | ---------------- | ----------------- | ---------------- | ---------------- |
