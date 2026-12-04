@@ -3,6 +3,7 @@
 | Objectname |       Image       |
 | :--------: | :---------------: |
 | Black Tea | ![](./oyoshi.jpg) |
+| Coke | ![](./coke.jpg) |
 | Green Tea | ![](./itoen.jpg) |
 | Kopi-o | ![](./nescafe.jpg) |
 | Latte | ![](./mad_coffee.jpg) |
@@ -36,6 +37,7 @@
 
 | Objectname |      Image       |
 | :--------: | :--------------: |
+| cup | ![](./cup.jpg) |
 | spoon | ![](./spoon.jpg) |
 | plate | ![](./plate.jpg) |
 | fork | ![](./fork.jpg) |
