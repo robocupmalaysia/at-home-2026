@@ -7,6 +7,11 @@
   - [@Home Open Platform League](#home-open-platform-league)
   - [@Home Education](#home-education)
 - [Arena Layout](#arena-layout)
+- [Task Information](#task-information)
+  - [Help_Me_Carry](#help-me-carry)
+  - [General Purpose Service Robot](#general-purpose-service-robot)
+  - [Receptionist](#receptionist)
+  - [Storing Groceries](#storing-groceries)
 - [List of Items](#list-of-items)
  
 ## Rules
@@ -56,6 +61,33 @@
 #### Living Room
 
 ![Living Room](./maps/living_room.jpg)
+
+
+## Task Information
+
+### Help Me Carry
+
+**Note:**
+
+- [EDU] Team can select the location for the luggage, either on _a box_ or on _the floor_.
+
+![Carry My Luggage Layout](./maps/help_me_carry.png)
+
+### General Purpose Service Robot
+
+![General Purpose Service Robot Layout](./maps/gpsr.png)
+
+### Receptionist
+
+**Note:**
+
+![Receptionist Layout](./maps/receptionist.png)
+
+### Storing Groceries
+
+**Note:**
+
+![Receptionist Layout](./maps/storing.png)
 
 ## List of Items
 
