@@ -77,8 +77,8 @@
 
 #### Stage 2
 
-| Team name            | Clean the Table | EGPSR | Restaurant | Give Me a Hand | Total |
-| -------------------- | --------------- | ----- | ---------- | -------------- | ----- |
+| Team name            | Clean the Table | EGPSR | Restaurant | Give Me a Hand | Total (Unnormalized) | Total (Normalized) |
+| -------------------- | --------------- | ----- | ---------- | -------------- | -------------------- | ------------------ |
 | UPM | 540 | 750 | 0 | 300 | 1,590 | 76.63 |
 | UTAR | 15 | 150 | 320 | 0 | 485 | 23.37 |
 
@@ -91,10 +91,10 @@
 
 #### Overall
 
-| Team name            | Stage 1 | Stage 2 | Final | Total |
-| -------------------- | ------- | ------- | ----- | ----- |
-| UPM | TBA | TBA | TBA | TBA |
-| UTAR | TBA | TBA | TBA | TBA |
+| Team name            | Stage 1 | Stage 2 | Final | Poster | Total |
+| -------------------- | ------- | ------- | ----- | ------ | ----- |
+| UPM | TBA | TBA | TBA | TBA | TBA |
+| UTAR | TBA | TBA | TBA | TBA | TBA |
 
 ### @Home EDU
 
