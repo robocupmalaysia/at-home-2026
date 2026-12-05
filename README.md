@@ -310,6 +310,25 @@ TBA
 
 ![Give Me a Hand Layout](./maps/storing.png)
 
+### Final
+
+*Note:**
+
+- Change "opening the door of the apartment" to:
+  - Welcoming a guest into the house, offering a drink to the guest, and seating the guest in the living room (240)
+  - Telling the guest to take off shoes before entering the house (arena), and making sure the guest comply (160)
+- Remove "closing the dishwasher"
+- For "closing a cabinet door":
+  - there will be only one door left open
+  - the robot must gently close the door, not slamming the door or leaving the door ajar
+- Three custom tasks:
+  - Serving cereal to a bowl on the dining table (300)
+  - Finding the host inside the bedroom (at any location and in any posture), then guiding the host to meet the guest and introducing their names (300)
+  - Combining trashes into one bin by taking any bin, pouring trashes in that bin into another bin, and taking the bin back to its place (300)
+- The duration limit is 20 minutes.
+
+![Final Layout](./maps/final.png)
+
 ## List of Items
 
 - [List of names](./names/names.md)
