@@ -8,13 +8,13 @@
   - [@Home Education](#home-education)
 - [Scores](#scores)
   - [@Home OPL](#home-opl)
-    - [Poster](#poster-unnormalized)
+    - [Poster](#poster)
     - [Stage 1](#stage-1)
     - [Stage 2](#stage-2)
     - [Final](#final)
     - [Overall](#overall)
   - [@Home EDU](#home-edu)
-    - [Poster](#poster-unnormalized-1)
+    - [Poster](#poster-unnormalized)
     - [Tasks](#tasks-unnormalized)
     - [Final](#final-1)
 - [Schedules](#schedules)
@@ -61,12 +61,12 @@
 
 ### @Home OPL
 
-#### Poster (Unnormalized)
+#### Poster
 
-| Team name | Score |
-| --------- | ----- |
-| UPM | 9.5 |
-| UTAR | 10 |
+| Team name | Score (Unnormalized) | Score (Normalized) |
+| --------- | -------------------- | ------------------ |
+| UPM | 9.5 | 48.72 |
+| UTAR | 10 | 51.28 |
 
 #### Stage 1
 
