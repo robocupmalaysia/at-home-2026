@@ -9,9 +9,10 @@
 - [Scores](#scores)
   - [@Home OPL](#home-opl)
     - [Poster](#poster-unnormalized)
-    - [Stage 1](#stage-1-unnormalized)
-    - [Stage 2](#stage-2-unnormalized)
+    - [Stage 1](#stage-1)
+    - [Stage 2](#stage-2)
     - [Final](#final)
+    - [Overall](#overall)
   - [@Home EDU](#home-edu)
     - [Poster](#poster-unnormalized-1)
     - [Tasks](#tasks-unnormalized)
@@ -87,6 +88,13 @@
 | -------------------- | ----- |
 | UPM | TBA |
 | UTAR | TBA |
+
+#### Overall
+
+| Team name            | Stage 1 | Stage 2 | Final | Total |
+| -------------------- | ------- | ------- | ----- | ----- |
+| UPM | TBA | TBA | TBA | TBA |
+| UTAR | TBA | TBA | TBA | TBA |
 
 ### @Home EDU
 
