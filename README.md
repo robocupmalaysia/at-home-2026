@@ -312,7 +312,7 @@ TBA
 
 ### Final
 
-*Note:**
+**Note:**
 
 - Change "opening the door of the apartment" to:
   - Welcoming a guest into the house, offering a drink to the guest, and seating the guest in the living room (240)
