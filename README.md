@@ -27,6 +27,7 @@
   - [General Purpose Service Robot](#general-purpose-service-robot)
   - [Receptionist](#receptionist)
   - [Storing Groceries](#storing-groceries)
+  - [Give Me a Hand](#give-me-a-hand)
 - [List of Items](#list-of-items)
  
 ## Rules
@@ -285,7 +286,21 @@ TBA
 
 - The shopping bag is the one used in "Help Me Carry" task.
 
-![Receptionist Layout](./maps/storing.png)
+![Storing Groceries Layout](./maps/storing.png)
+
+### Give Me a Hand
+
+**Note:**
+
+- All items used in this task are in the [list of known objects](./objects/objects.md).
+- The target containers include:
+  - Trash Bin
+  - Bowl
+  - Table
+  - Dish Washer
+  - Shelf
+
+![Give Me a Hand Layout](./maps/storing.png)
 
 ## List of Items
 
