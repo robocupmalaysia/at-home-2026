@@ -65,22 +65,22 @@
 
 | Team name | Score (Unnormalized) | Score (Normalized) |
 | --------- | -------------------- | ------------------ |
-| UPM | 9.5 | 48.72 |
-| UTAR | 10 | 51.28 |
+| UPM | 9.5 | 95.00 |
+| UTAR | 10 | 100.00 |
 
 #### Stage 1
 
 | Team name            | Help Me Carry | GPSR | Receptionist | Storing Groceries | Total (Unnormalized) | Total (Normalized) |
 | -------------------- | ------------- | ---- | ------------ | ----------------- | -------------------- | ------------------ |
-| UPM | 400 | 0 | 0 | 45 | 445 | 96.74 |
-| UTAR | 0 | 0 | 0 | 15 | 15 |  3.26 |
+| UPM | 400 | 0 | 0 | 45 | 445 | 100.00 |
+| UTAR | 0 | 0 | 0 | 15 | 15 |  3.37 |
 
 #### Stage 2
 
 | Team name            | Clean the Table | EGPSR | Restaurant | Give Me a Hand | Total (Unnormalized) | Total (Normalized) |
 | -------------------- | --------------- | ----- | ---------- | -------------- | -------------------- | ------------------ |
-| UPM | 540 | 750 | 0 | 300 | 1,590 | 76.63 |
-| UTAR | 15 | 150 | 320 | 0 | 485 | 23.37 |
+| UPM | 540 | 750 | 0 | 300 | 1,590 | 100.00 |
+| UTAR | 15 | 150 | 320 | 0 | 485 | 30.50 |
 
 #### Final
 
